@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1332
+# TOTAL: 1338
 
 payload:
   - '+.00333118.com'
@@ -12,6 +12,7 @@ payload:
   - '+.0734cn.top'
   - '+.0759mall.com'
   - '+.08137tabw.com'
+  - '+.09517260.com'
   - '+.10fuzhu.com'
   - '+.10laodian.com'
   - '+.112114.eu.org'
@@ -179,6 +180,7 @@ payload:
   - '+.axuex.top'
   - '+.azpromotion.com'
   - '+.azurpromilia.com'
+  - '+.b675211.com'
   - '+.b7f3192.com'
   - '+.ba-hospital.com'
   - '+.babawar.com'
@@ -418,6 +420,7 @@ payload:
   - '+.fuyinkeji.top'
   - '+.fuziche.com'
   - '+.fzedu.pub'
+  - '+.fzhygame.com'
   - '+.fzshouji.com'
   - '+.fzvcolco.com'
   - '+.fzwqq.com'
@@ -580,6 +583,7 @@ payload:
   - '+.hwwlyz.com'
   - '+.hwzuku.com'
   - '+.hybiome.com'
+  - '+.hzhuanen.top'
   - '+.hzlawyer.net'
   - '+.hzqsn.com'
   - '+.hzssjp.com'
@@ -652,6 +656,7 @@ payload:
   - '+.jjzyy.org'
   - '+.jkgeek.com'
   - '+.jnsjz.com'
+  - '+.jqcha.com'
   - '+.jsj.top'
   - '+.jspvz.com'
   - '+.jtti.cc'
@@ -958,6 +963,7 @@ payload:
   - '+.scratch5.com'
   - '+.sct.ftqq.com'
   - '+.scyol.com'
+  - '+.sczhgx.com'
   - '+.sdk-log-upload-os.hoyoverse.com'
   - '+.sduc.cloud'
   - '+.seaflysoft.com'
