@@ -1,13 +1,14 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1338
+# TOTAL: 1346
 
 payload:
   - '+.00333118.com'
   - '+.0044696.com'
   - '+.028zk01.net'
   - '+.03241119.xyz'
+  - '+.03917003.com'
   - '+.04805545.com'
   - '+.0734cn.top'
   - '+.0759mall.com'
@@ -334,6 +335,7 @@ payload:
   - '+.diyiedu.com'
   - '+.dldcsj.com'
   - '+.dnshe.com'
+  - '+.doc110.com'
   - '+.docker.1panel.live'
   - '+.docker.kejilion.pro'
   - '+.docker.unsee.tech'
@@ -424,6 +426,7 @@ payload:
   - '+.fzshouji.com'
   - '+.fzvcolco.com'
   - '+.fzwqq.com'
+  - '+.g74.com'
   - '+.g7c3wqc.cc'
   - '+.gacicv.com'
   - '+.gaishitongshu.com'
@@ -582,6 +585,7 @@ payload:
   - '+.hwjianmo.com'
   - '+.hwwlyz.com'
   - '+.hwzuku.com'
+  - '+.hxzhyl.com'
   - '+.hybiome.com'
   - '+.hzhuanen.top'
   - '+.hzlawyer.net'
@@ -796,6 +800,7 @@ payload:
   - '+.moctory.com'
   - '+.modaiyun.com'
   - '+.modelscope.net'
+  - '+.mojuedu.com'
   - '+.monkeyray.net'
   - '+.montain.top'
   - '+.morefuntengyun.com'
@@ -853,6 +858,7 @@ payload:
   - '+.onesetapp.com'
   - '+.onetoken.sh'
   - '+.onetools.top'
+  - '+.open.ad.jp'
   - '+.openappfilter.com'
   - '+.opencool.top'
   - '+.openevai.com'
@@ -1247,6 +1253,7 @@ payload:
   - '+.xzsckj.com'
   - '+.xzzhtc.com'
   - '+.yayi360.com'
+  - '+.yc027.com'
   - '+.ychpt.com'
   - '+.ycjintou.com'
   - '+.ycoo.net'
@@ -1288,6 +1295,7 @@ payload:
   - '+.yueyouqu.com'
   - '+.yunqin.online'
   - '+.yunzuoye.net'
+  - '+.yx007.com'
   - '+.yydsys.de'
   - '+.yyshub.top'
   - '+.yyxdmn.com'
