@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1680
+# TOTAL: 1685
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -226,6 +226,7 @@ payload:
   - DOMAIN-SUFFIX,adobe.com
   - DOMAIN-SUFFIX,adosmo.com
   - DOMAIN-SUFFIX,adsmart.cc
+  - DOMAIN-SUFFIX,adyunyi.com
   - DOMAIN-SUFFIX,afeica.com
   - DOMAIN-SUFFIX,afuns.me
   - DOMAIN-SUFFIX,agag.pp.ua
@@ -782,6 +783,7 @@ payload:
   - DOMAIN-SUFFIX,jspvz.com
   - DOMAIN-SUFFIX,jtti.cc
   - DOMAIN-SUFFIX,juantui.com
+  - DOMAIN-SUFFIX,jufenba.com
   - DOMAIN-SUFFIX,julebu.co
   - DOMAIN-SUFFIX,jxjktzjt.com
   - DOMAIN-SUFFIX,jxpp.com
@@ -1173,6 +1175,7 @@ payload:
   - DOMAIN-SUFFIX,szfx.top
   - DOMAIN-SUFFIX,szmtzd.com
   - DOMAIN-SUFFIX,sztopten.com
+  - DOMAIN-SUFFIX,szyfyy.com
   - DOMAIN-SUFFIX,szyrtech.com
   - DOMAIN-SUFFIX,taichuansmart.com
   - DOMAIN-SUFFIX,tailgdd.com
@@ -1358,6 +1361,7 @@ payload:
   - DOMAIN-SUFFIX,xiuxitong.com
   - DOMAIN-SUFFIX,xiwang.com
   - DOMAIN-SUFFIX,xixih.cc
+  - DOMAIN-SUFFIX,xkdaili.com
   - DOMAIN-SUFFIX,xkkapk.com
   - DOMAIN-SUFFIX,xmearth.online
   - DOMAIN-SUFFIX,xmsnh.com
@@ -1390,6 +1394,7 @@ payload:
   - DOMAIN-SUFFIX,ydayc.com
   - DOMAIN-SUFFIX,ydxian.xyz
   - DOMAIN-SUFFIX,yeguo-duanju.online
+  - DOMAIN-SUFFIX,yeguo.app
   - DOMAIN-SUFFIX,yeguodj.com
   - DOMAIN-SUFFIX,ygdj17.com
   - DOMAIN-SUFFIX,yh29798.com
