@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1685
+# TOTAL: 1693
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -213,6 +213,7 @@ payload:
   - DOMAIN-SUFFIX,a047.com
   - DOMAIN-SUFFIX,a0d.top
   - DOMAIN-SUFFIX,aaawz.cc
+  - DOMAIN-SUFFIX,abctimecdn.com
   - DOMAIN-SUFFIX,abctougu.com
   - DOMAIN-SUFFIX,acepanel.net
   - DOMAIN-SUFFIX,acgdraw.com
@@ -337,6 +338,7 @@ payload:
   - DOMAIN-SUFFIX,calmate.cc
   - DOMAIN-SUFFIX,canghaiip.com
   - DOMAIN-SUFFIX,cangjie-lang.net
+  - DOMAIN-SUFFIX,cbge.top
   - DOMAIN-SUFFIX,cbn.id
   - DOMAIN-SUFFIX,cc-gateway.com
   - DOMAIN-SUFFIX,cc.ink
@@ -470,6 +472,7 @@ payload:
   - DOMAIN-SUFFIX,eceshi.com
   - DOMAIN-SUFFIX,ectaiping.com
   - DOMAIN-SUFFIX,edyr2ip7zg.com
+  - DOMAIN-SUFFIX,eetfo.com
   - DOMAIN-SUFFIX,eezygoapi.com
   - DOMAIN-SUFFIX,ehdjskx.com
   - DOMAIN-SUFFIX,einfo-tech.com
@@ -729,6 +732,7 @@ payload:
   - DOMAIN-SUFFIX,ijingyi.com
   - DOMAIN-SUFFIX,ilucky.net
   - DOMAIN-SUFFIX,imacos.top
+  - DOMAIN-SUFFIX,imhu.ink
   - DOMAIN-SUFFIX,indeedpower.com
   - DOMAIN-SUFFIX,inetlab.top
   - DOMAIN-SUFFIX,inextos.com
@@ -1011,6 +1015,7 @@ payload:
   - DOMAIN-SUFFIX,pheicloud.com
   - DOMAIN-SUFFIX,piedaochuan.top
   - DOMAIN-SUFFIX,pinshuxsw.com
+  - DOMAIN-SUFFIX,pistag.com
   - DOMAIN-SUFFIX,pixcheese.com
   - DOMAIN-SUFFIX,pjnoeru.top
   - DOMAIN-SUFFIX,pkghund.com
@@ -1122,6 +1127,7 @@ payload:
   - DOMAIN-SUFFIX,shuangxiumall.com
   - DOMAIN-SUFFIX,shuinfo.com
   - DOMAIN-SUFFIX,shulex.com
+  - DOMAIN-SUFFIX,shumengsomate.com
   - DOMAIN-SUFFIX,shunjing.xin
   - DOMAIN-SUFFIX,shuqiandiqiu.com
   - DOMAIN-SUFFIX,shytkjgs.com
@@ -1177,6 +1183,7 @@ payload:
   - DOMAIN-SUFFIX,sztopten.com
   - DOMAIN-SUFFIX,szyfyy.com
   - DOMAIN-SUFFIX,szyrtech.com
+  - DOMAIN-SUFFIX,tadelove.com
   - DOMAIN-SUFFIX,taichuansmart.com
   - DOMAIN-SUFFIX,tailgdd.com
   - DOMAIN-SUFFIX,taiqp.com
@@ -1286,6 +1293,7 @@ payload:
   - DOMAIN-SUFFIX,warmheart.top
   - DOMAIN-SUFFIX,wawo.cc
   - DOMAIN-SUFFIX,we-stats.com
+  - DOMAIN-SUFFIX,webchecks.site
   - DOMAIN-SUFFIX,webportal.top
   - DOMAIN-SUFFIX,webs.vc
   - DOMAIN-SUFFIX,weiguangshanyao.com

@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1482
+# TOTAL: 1490
 
 payload:
   - '+.00333118.com'
@@ -116,6 +116,7 @@ payload:
   - '+.a047.com'
   - '+.a0d.top'
   - '+.aaawz.cc'
+  - '+.abctimecdn.com'
   - '+.abctougu.com'
   - '+.acepanel.net'
   - '+.acgdraw.com'
@@ -240,6 +241,7 @@ payload:
   - '+.calmate.cc'
   - '+.canghaiip.com'
   - '+.cangjie-lang.net'
+  - '+.cbge.top'
   - '+.cbn.id'
   - '+.cc-gateway.com'
   - '+.cc.ink'
@@ -373,6 +375,7 @@ payload:
   - '+.eceshi.com'
   - '+.ectaiping.com'
   - '+.edyr2ip7zg.com'
+  - '+.eetfo.com'
   - '+.eezygoapi.com'
   - '+.ehdjskx.com'
   - '+.einfo-tech.com'
@@ -632,6 +635,7 @@ payload:
   - '+.ijingyi.com'
   - '+.ilucky.net'
   - '+.imacos.top'
+  - '+.imhu.ink'
   - '+.indeedpower.com'
   - '+.inetlab.top'
   - '+.inextos.com'
@@ -914,6 +918,7 @@ payload:
   - '+.pheicloud.com'
   - '+.piedaochuan.top'
   - '+.pinshuxsw.com'
+  - '+.pistag.com'
   - '+.pixcheese.com'
   - '+.pjnoeru.top'
   - '+.pkghund.com'
@@ -1025,6 +1030,7 @@ payload:
   - '+.shuangxiumall.com'
   - '+.shuinfo.com'
   - '+.shulex.com'
+  - '+.shumengsomate.com'
   - '+.shunjing.xin'
   - '+.shuqiandiqiu.com'
   - '+.shytkjgs.com'
@@ -1080,6 +1086,7 @@ payload:
   - '+.sztopten.com'
   - '+.szyfyy.com'
   - '+.szyrtech.com'
+  - '+.tadelove.com'
   - '+.taichuansmart.com'
   - '+.tailgdd.com'
   - '+.taiqp.com'
@@ -1189,6 +1196,7 @@ payload:
   - '+.warmheart.top'
   - '+.wawo.cc'
   - '+.we-stats.com'
+  - '+.webchecks.site'
   - '+.webportal.top'
   - '+.webs.vc'
   - '+.weiguangshanyao.com'
