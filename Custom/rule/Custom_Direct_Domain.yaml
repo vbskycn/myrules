@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1490
+# TOTAL: 1493
 
 payload:
   - '+.00333118.com'
@@ -113,6 +113,7 @@ payload:
   - '+.985hezi.com'
   - '+.998tool.com'
   - '+.9999jt.com'
+  - '+.9kr8mza.top'
   - '+.a047.com'
   - '+.a0d.top'
   - '+.aaawz.cc'
@@ -1118,6 +1119,7 @@ payload:
   - '+.thmnet.com'
   - '+.threep.top'
   - '+.threewinnersid.com'
+  - '+.thw8p8.com'
   - '+.tianlala.com'
   - '+.tianruo.xyz'
   - '+.timbrd.com'
@@ -1366,6 +1368,7 @@ payload:
   - '+.zhituwujie.com'
   - '+.zhixingyunke.com'
   - '+.zhongancloud.com'
+  - '+.zhongtmz.com'
   - '+.zhouyiy.com'
   - '+.zhu.today'
   - '+.zhytstudio.com'
