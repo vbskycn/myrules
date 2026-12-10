@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1696
+# TOTAL: 1702
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -190,6 +190,7 @@ payload:
   - DOMAIN-SUFFIX,7sef.com
   - DOMAIN-SUFFIX,800686.xyz
   - DOMAIN-SUFFIX,80168930.com
+  - DOMAIN-SUFFIX,80597668.com
   - DOMAIN-SUFFIX,847ds.com
   - DOMAIN-SUFFIX,85sc.com
   - DOMAIN-SUFFIX,86656.net
@@ -205,6 +206,7 @@ payload:
   - DOMAIN-SUFFIX,900cha.com
   - DOMAIN-SUFFIX,91biu.work
   - DOMAIN-SUFFIX,91shenfan.com
+  - DOMAIN-SUFFIX,92431820.com
   - DOMAIN-SUFFIX,975135.xyz
   - DOMAIN-SUFFIX,97973399.com
   - DOMAIN-SUFFIX,985hezi.com
@@ -589,6 +591,7 @@ payload:
   - DOMAIN-SUFFIX,goofish.pro
   - DOMAIN-SUFFIX,googoc.com
   - DOMAIN-SUFFIX,gootho.com
+  - DOMAIN-SUFFIX,gou.fan
   - DOMAIN-SUFFIX,gpetrip.com
   - DOMAIN-SUFFIX,gpgwx.com
   - DOMAIN-SUFFIX,greennet-inc.com
@@ -804,6 +807,7 @@ payload:
   - DOMAIN-SUFFIX,kaiqi.xin
   - DOMAIN-SUFFIX,kamhing.net
   - DOMAIN-SUFFIX,kancaibao.com
+  - DOMAIN-SUFFIX,kanturj.com
   - DOMAIN-SUFFIX,kanv7k.live
   - DOMAIN-SUFFIX,kanxiquan.com
   - DOMAIN-SUFFIX,kaspersky-labs.com
@@ -1170,6 +1174,7 @@ payload:
   - DOMAIN-SUFFIX,suto.top
   - DOMAIN-SUFFIX,suu-fun.com
   - DOMAIN-SUFFIX,suyur.com
+  - DOMAIN-SUFFIX,svenson.vip
   - DOMAIN-SUFFIX,svyun.com
   - DOMAIN-SUFFIX,sxdidc.com
   - DOMAIN-SUFFIX,sxjd.ink
@@ -1364,6 +1369,7 @@ payload:
   - DOMAIN-SUFFIX,xingmojs.com
   - DOMAIN-SUFFIX,xingpaste.com
   - DOMAIN-SUFFIX,xingyaozhilian.com
+  - DOMAIN-SUFFIX,xinjngtech.com
   - DOMAIN-SUFFIX,xinstall.top
   - DOMAIN-SUFFIX,xinxinlan.ink
   - DOMAIN-SUFFIX,xinyonghome.com
