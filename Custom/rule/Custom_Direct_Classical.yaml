@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1702
+# TOTAL: 1705
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -519,6 +519,7 @@ payload:
   - DOMAIN-SUFFIX,fm-vip.com
   - DOMAIN-SUFFIX,fnspeed.net
   - DOMAIN-SUFFIX,fofuai.com
+  - DOMAIN-SUFFIX,fosunxcz.com
   - DOMAIN-SUFFIX,founderyt.com
   - DOMAIN-SUFFIX,fowep.com
   - DOMAIN-SUFFIX,freetv.top
@@ -1067,6 +1068,7 @@ payload:
   - DOMAIN-SUFFIX,qmeng.top
   - DOMAIN-SUFFIX,qmpx.net
   - DOMAIN-SUFFIX,qpe27.top
+  - DOMAIN-SUFFIX,qqzeng.com
   - DOMAIN-SUFFIX,qswpt.com
   - DOMAIN-SUFFIX,quanxinfu.com
   - DOMAIN-SUFFIX,quanzhua.com
@@ -1419,6 +1421,7 @@ payload:
   - DOMAIN-SUFFIX,yibanbianji.com
   - DOMAIN-SUFFIX,yicaiykt.com
   - DOMAIN-SUFFIX,yikeapi.com
+  - DOMAIN-SUFFIX,yilihui.com
   - DOMAIN-SUFFIX,yingshi.dog
   - DOMAIN-SUFFIX,yinuofuli.com
   - DOMAIN-SUFFIX,yishares.com
