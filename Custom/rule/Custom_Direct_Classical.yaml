@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1705
+# TOTAL: 1709
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -182,6 +182,7 @@ payload:
   - DOMAIN-SUFFIX,6z2h1lycfw.cc
   - DOMAIN-SUFFIX,71.am
   - DOMAIN-SUFFIX,7189099.com
+  - DOMAIN-SUFFIX,73401839.com
   - DOMAIN-SUFFIX,737698.xyz
   - DOMAIN-SUFFIX,757abc.com
   - DOMAIN-SUFFIX,77505113.com
@@ -652,6 +653,7 @@ payload:
   - DOMAIN-SUFFIX,hdbz.net
   - DOMAIN-SUFFIX,hdcm00.com
   - DOMAIN-SUFFIX,heifeichixu.com
+  - DOMAIN-SUFFIX,heiliao.com
   - DOMAIN-SUFFIX,hexieark.com
   - DOMAIN-SUFFIX,hexiny.com
   - DOMAIN-SUFFIX,heysida.com
@@ -781,6 +783,7 @@ payload:
   - DOMAIN-SUFFIX,jingheiot.com
   - DOMAIN-SUFFIX,jingxi-wl.com
   - DOMAIN-SUFFIX,jinsan168.com
+  - DOMAIN-SUFFIX,jinshida2025.com
   - DOMAIN-SUFFIX,jinzanzan.com
   - DOMAIN-SUFFIX,jiqw.com
   - DOMAIN-SUFFIX,jjwer.com
@@ -1408,6 +1411,7 @@ payload:
   - DOMAIN-SUFFIX,ychpt.com
   - DOMAIN-SUFFIX,ycjintou.com
   - DOMAIN-SUFFIX,ycoo.net
+  - DOMAIN-SUFFIX,ycpw1chbvb.com
   - DOMAIN-SUFFIX,ycyct.com
   - DOMAIN-SUFFIX,ydayc.com
   - DOMAIN-SUFFIX,ydxian.xyz
