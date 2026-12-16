@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1746
+# TOTAL: 1751
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -139,6 +139,7 @@ payload:
   - DOMAIN-SUFFIX,2mcnxs.cc
   - DOMAIN-SUFFIX,33442805.com
   - DOMAIN-SUFFIX,34619481.com
+  - DOMAIN-SUFFIX,360caigoubang.com
   - DOMAIN-SUFFIX,360luxiang.com
   - DOMAIN-SUFFIX,365ting.com
   - DOMAIN-SUFFIX,365wp.top
@@ -388,6 +389,7 @@ payload:
   - DOMAIN-SUFFIX,chuangke.tv
   - DOMAIN-SUFFIX,chuguansmart.com
   - DOMAIN-SUFFIX,chujingapp.com
+  - DOMAIN-SUFFIX,chujingservice.com
   - DOMAIN-SUFFIX,chushi.cool
   - DOMAIN-SUFFIX,chyqaq.online
   - DOMAIN-SUFFIX,ciallo.party
@@ -505,6 +507,7 @@ payload:
   - DOMAIN-SUFFIX,eyosc.com
   - DOMAIN-SUFFIX,f691ax6.cc
   - DOMAIN-SUFFIX,faka163.com
+  - DOMAIN-SUFFIX,faramita.cloud
   - DOMAIN-SUFFIX,fastify.cc
   - DOMAIN-SUFFIX,fb71ef91e1014.beer
   - DOMAIN-SUFFIX,fdfinvoice.com
@@ -695,6 +698,7 @@ payload:
   - DOMAIN-SUFFIX,hoyoget.com
   - DOMAIN-SUFFIX,hpr7e.top
   - DOMAIN-SUFFIX,hprtupgrade.com
+  - DOMAIN-SUFFIX,hqbsh.com
   - DOMAIN-SUFFIX,hrhgstock.com
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsdxdl.com
@@ -750,6 +754,7 @@ payload:
   - DOMAIN-SUFFIX,igpsport.com
   - DOMAIN-SUFFIX,ijdhend.com
   - DOMAIN-SUFFIX,ijingyi.com
+  - DOMAIN-SUFFIX,ikuns.top
   - DOMAIN-SUFFIX,ilucky.net
   - DOMAIN-SUFFIX,imacos.top
   - DOMAIN-SUFFIX,imhu.ink
