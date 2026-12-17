@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1751
+# TOTAL: 1753
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -1244,6 +1244,7 @@ payload:
   - DOMAIN-SUFFIX,tcp.pub
   - DOMAIN-SUFFIX,tcp5.com
   - DOMAIN-SUFFIX,tcy365.net
+  - DOMAIN-SUFFIX,tdp.fan
   - DOMAIN-SUFFIX,tdrgame.top
   - DOMAIN-SUFFIX,teoyouth.com
   - DOMAIN-SUFFIX,terra-master.com
@@ -1289,6 +1290,7 @@ payload:
   - DOMAIN-SUFFIX,ttcl.top
   - DOMAIN-SUFFIX,ttshitu.com
   - DOMAIN-SUFFIX,tualatin.club
+  - DOMAIN-SUFFIX,tuihaowu.com
   - DOMAIN-SUFFIX,tulipsport.com
   - DOMAIN-SUFFIX,tumukaoyan.com
   - DOMAIN-SUFFIX,tuxing.art
