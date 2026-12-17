@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1753
+# TOTAL: 1757
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -397,10 +397,12 @@ payload:
   - DOMAIN-SUFFIX,cilizhai.net
   - DOMAIN-SUFFIX,cindy.app
   - DOMAIN-SUFFIX,ciyuancenter.cc
+  - DOMAIN-SUFFIX,ckbf88.com
   - DOMAIN-SUFFIX,claisly.com
   - DOMAIN-SUFFIX,clivia.fun
   - DOMAIN-SUFFIX,cloudllll.com
   - DOMAIN-SUFFIX,cloudseekr.com
+  - DOMAIN-SUFFIX,cloudservice.games
   - DOMAIN-SUFFIX,cmbc.run
   - DOMAIN-SUFFIX,cmhk.com
   - DOMAIN-SUFFIX,cmrh.com
@@ -410,6 +412,7 @@ payload:
   - DOMAIN-SUFFIX,code-relay.com
   - DOMAIN-SUFFIX,code.fun
   - DOMAIN-SUFFIX,codeloop.top
+  - DOMAIN-SUFFIX,codetree.top
   - DOMAIN-SUFFIX,coffee-iot.com
   - DOMAIN-SUFFIX,cone-x.com
   - DOMAIN-SUFFIX,congmiqq.com
@@ -870,6 +873,7 @@ payload:
   - DOMAIN-SUFFIX,leelen.com
   - DOMAIN-SUFFIX,letaoedu.com
   - DOMAIN-SUFFIX,letnovel3.com
+  - DOMAIN-SUFFIX,leux.cc
   - DOMAIN-SUFFIX,leux.net
   - DOMAIN-SUFFIX,lezuan6.com
   - DOMAIN-SUFFIX,lfdapengu.com

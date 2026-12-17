@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1550
+# TOTAL: 1554
 
 payload:
   - '+.00333118.com'
@@ -300,10 +300,12 @@ payload:
   - '+.cilizhai.net'
   - '+.cindy.app'
   - '+.ciyuancenter.cc'
+  - '+.ckbf88.com'
   - '+.claisly.com'
   - '+.clivia.fun'
   - '+.cloudllll.com'
   - '+.cloudseekr.com'
+  - '+.cloudservice.games'
   - '+.cmbc.run'
   - '+.cmhk.com'
   - '+.cmrh.com'
@@ -313,6 +315,7 @@ payload:
   - '+.code-relay.com'
   - '+.code.fun'
   - '+.codeloop.top'
+  - '+.codetree.top'
   - '+.coffee-iot.com'
   - '+.cone-x.com'
   - '+.congmiqq.com'
@@ -773,6 +776,7 @@ payload:
   - '+.leelen.com'
   - '+.letaoedu.com'
   - '+.letnovel3.com'
+  - '+.leux.cc'
   - '+.leux.net'
   - '+.lezuan6.com'
   - '+.lfdapengu.com'
