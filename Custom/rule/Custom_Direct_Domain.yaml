@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1554
+# TOTAL: 1559
 
 payload:
   - '+.00333118.com'
@@ -432,6 +432,7 @@ payload:
   - '+.fhendj.com'
   - '+.fileh.xyz'
   - '+.filej.xyz'
+  - '+.fileshider.com'
   - '+.fitkingshop.com'
   - '+.fjdejing.com'
   - '+.fjpit.com'
@@ -946,6 +947,7 @@ payload:
   - '+.packertec.com'
   - '+.paijitang.com'
   - '+.pailedi.com'
+  - '+.panel-tag.com'
   - '+.panjue.com'
   - '+.panso.vip'
   - '+.paojiaoyun.com'
@@ -970,6 +972,7 @@ payload:
   - '+.plusus1.younoyes.com'
   - '+.plusus2.younoyes.com'
   - '+.plusus3.younoyes.com'
+  - '+.polymas.com'
   - '+.ponyemu.com'
   - '+.pookcdn.net'
   - '+.pool.ntp.org'
@@ -1039,6 +1042,7 @@ payload:
   - '+.saduck.top'
   - '+.safecaptcha.com'
   - '+.sanligu.top'
+  - '+.santiyu.com'
   - '+.sapphiretech.com'
   - '+.sbtia.com'
   - '+.scbaijia.com'
@@ -1092,6 +1096,7 @@ payload:
   - '+.skxvc.com'
   - '+.skyts.net'
   - '+.smartbed.ink'
+  - '+.smartpanle.com'
   - '+.smartryan.com'
   - '+.smw9t0a.cc'
   - '+.snfox.com'
