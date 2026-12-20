@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1764
+# TOTAL: 1770
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -340,6 +340,7 @@ payload:
   - DOMAIN-SUFFIX,bsbsb.top
   - DOMAIN-SUFFIX,btgpy.com
   - DOMAIN-SUFFIX,btsel5g.cc
+  - DOMAIN-SUFFIX,bua.pp.ua
   - DOMAIN-SUFFIX,bunny.net
   - DOMAIN-SUFFIX,bvmlt.top
   - DOMAIN-SUFFIX,bxjddjt.com
@@ -744,6 +745,7 @@ payload:
   - DOMAIN-SUFFIX,iadlioo.com
   - DOMAIN-SUFFIX,ibnjl.shop
   - DOMAIN-SUFFIX,ibwm5lynb6.com
+  - DOMAIN-SUFFIX,iceawa.com
   - DOMAIN-SUFFIX,ichongjiayuan.com
   - DOMAIN-SUFFIX,icitycdn.com
   - DOMAIN-SUFFIX,icvcs.com
@@ -865,6 +867,7 @@ payload:
   - DOMAIN-SUFFIX,kuleu.com
   - DOMAIN-SUFFIX,kuntapp.com
   - DOMAIN-SUFFIX,kwai.net
+  - DOMAIN-SUFFIX,lanjiemao.com
   - DOMAIN-SUFFIX,lanyun.net
   - DOMAIN-SUFFIX,laogongju.com
   - DOMAIN-SUFFIX,latexlive.com
@@ -910,6 +913,7 @@ payload:
   - DOMAIN-SUFFIX,luxiangwu.com
   - DOMAIN-SUFFIX,lw5.co
   - DOMAIN-SUFFIX,lx51ib3szv.cc
+  - DOMAIN-SUFFIX,lybua.top
   - DOMAIN-SUFFIX,lyihub.com
   - DOMAIN-SUFFIX,lyilife.com
   - DOMAIN-SUFFIX,lzgame.top
@@ -1323,6 +1327,7 @@ payload:
   - DOMAIN-SUFFIX,ulife.group
   - DOMAIN-SUFFIX,uploadlog.com
   - DOMAIN-SUFFIX,upoem1.com
+  - DOMAIN-SUFFIX,uqitong.top
   - DOMAIN-SUFFIX,us.ci
   - DOMAIN-SUFFIX,v-koolsh.com
   - DOMAIN-SUFFIX,vanjee.net
@@ -1507,6 +1512,7 @@ payload:
   - DOMAIN-SUFFIX,yuanqidesk3.com
   - DOMAIN-SUFFIX,yueti.vip
   - DOMAIN-SUFFIX,yueyouqu.com
+  - DOMAIN-SUFFIX,yukaidi.top
   - DOMAIN-SUFFIX,yunchen888.com
   - DOMAIN-SUFFIX,yunqin.online
   - DOMAIN-SUFFIX,yunzuoye.net
