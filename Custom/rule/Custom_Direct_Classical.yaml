@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1788
+# TOTAL: 1796
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -252,6 +252,7 @@ payload:
   - DOMAIN-SUFFIX,aidien.fun
   - DOMAIN-SUFFIX,aidream.website
   - DOMAIN-SUFFIX,aigodlike.com
+  - DOMAIN-SUFFIX,aimes-soft.com
   - DOMAIN-SUFFIX,ainfinit.com
   - DOMAIN-SUFFIX,aisnogames.com
   - DOMAIN-SUFFIX,aistudio-app.com
@@ -381,6 +382,7 @@ payload:
   - DOMAIN-SUFFIX,chatlabs.net
   - DOMAIN-SUFFIX,chaxunjiao.com
   - DOMAIN-SUFFIX,chaz.fun
+  - DOMAIN-SUFFIX,chem-99.com
   - DOMAIN-SUFFIX,chengguo4.com
   - DOMAIN-SUFFIX,chengguodj.com
   - DOMAIN-SUFFIX,chenyuxia.com
@@ -681,6 +683,7 @@ payload:
   - DOMAIN-SUFFIX,hclassplatform.com
   - DOMAIN-SUFFIX,hdbz.net
   - DOMAIN-SUFFIX,hdcm00.com
+  - DOMAIN-SUFFIX,hddtool.com
   - DOMAIN-SUFFIX,heifeichixu.com
   - DOMAIN-SUFFIX,heiliao.com
   - DOMAIN-SUFFIX,hellotalk.com
@@ -935,6 +938,7 @@ payload:
   - DOMAIN-SUFFIX,machtalk.net
   - DOMAIN-SUFFIX,manbangcredit.com
   - DOMAIN-SUFFIX,manfuz.co
+  - DOMAIN-SUFFIX,maoyumeng.club
   - DOMAIN-SUFFIX,maticooads.com
   - DOMAIN-SUFFIX,maxdo.tech
   - DOMAIN-SUFFIX,mayihttp.com
@@ -948,6 +952,7 @@ payload:
   - DOMAIN-SUFFIX,mcxyzt.cc
   - DOMAIN-SUFFIX,medtechshare.com
   - DOMAIN-SUFFIX,meetkb.com
+  - DOMAIN-SUFFIX,meiawards.com
   - DOMAIN-SUFFIX,meijian.com
   - DOMAIN-SUFFIX,meimuyingxiao.com
   - DOMAIN-SUFFIX,meishiffx.online
@@ -976,11 +981,13 @@ payload:
   - DOMAIN-SUFFIX,miraiemby.com
   - DOMAIN-SUFFIX,misoso.cc
   - DOMAIN-SUFFIX,mixly.org
+  - DOMAIN-SUFFIX,mmlinux.com
   - DOMAIN-SUFFIX,mobai.sbs
   - DOMAIN-SUFFIX,mobbananagame.com
   - DOMAIN-SUFFIX,mochadj.com
   - DOMAIN-SUFFIX,moctory.com
   - DOMAIN-SUFFIX,modaiyun.com
+  - DOMAIN-SUFFIX,modaobj.com
   - DOMAIN-SUFFIX,modelscope.net
   - DOMAIN-SUFFIX,mojuedu.com
   - DOMAIN-SUFFIX,monkeyray.net
@@ -1161,6 +1168,7 @@ payload:
   - DOMAIN-SUFFIX,safecaptcha.com
   - DOMAIN-SUFFIX,sanligu.top
   - DOMAIN-SUFFIX,santiyu.com
+  - DOMAIN-SUFFIX,sanyjp.com
   - DOMAIN-SUFFIX,sapphiretech.com
   - DOMAIN-SUFFIX,sbtia.com
   - DOMAIN-SUFFIX,scbaijia.com
