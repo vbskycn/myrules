@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1580
+# TOTAL: 1585
 
 payload:
   - '+.00333118.com'
@@ -331,6 +331,7 @@ payload:
   - '+.cqhy.fun'
   - '+.cqjypg.com'
   - '+.cqnbmarathon.com'
+  - '+.cqshean.com'
   - '+.crrcgo.cc'
   - '+.crtyhr.com'
   - '+.csasnet.net'
@@ -381,6 +382,7 @@ payload:
   - '+.dockerpull.pw'
   - '+.dothantech.com'
   - '+.douqq.com'
+  - '+.drefine.com'
   - '+.dropiy.com'
   - '+.drvceo.com'
   - '+.dskj-ops.com'
@@ -430,6 +432,7 @@ payload:
   - '+.feiyujiaju.com'
   - '+.feizhiyi.com'
   - '+.fengda.me'
+  - '+.fengmian001.com'
   - '+.fengsutb.com'
   - '+.fenno.ai'
   - '+.fexsqz.com'
@@ -555,6 +558,7 @@ payload:
   - '+.gxnnxsqy.top'
   - '+.gxqmeiwujun.com'
   - '+.gxrke1715.com'
+  - '+.gyycgkb.com'
   - '+.gzjkoa.com'
   - '+.gzybao.com'
   - '+.h5bqb.top'
@@ -1029,6 +1033,7 @@ payload:
   - '+.qswpt.com'
   - '+.quanxinfu.com'
   - '+.quanzhua.com'
+  - '+.qushuiyin.ink'
   - '+.quwan.co'
   - '+.quxuanshu.com'
   - '+.qweapi.com'
