@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1593
+# TOTAL: 1598
 
 payload:
   - '+.00333118.com'
@@ -390,6 +390,7 @@ payload:
   - '+.dskj-ops.com'
   - '+.dtinsure.com'
   - '+.dtproj.top'
+  - '+.duoduoke.net'
   - '+.dushe1.app'
   - '+.duswx.com'
   - '+.dw2.co'
@@ -688,6 +689,7 @@ payload:
   - '+.infistar.cc'
   - '+.initaq.com'
   - '+.inmobicdn.net'
+  - '+.inout.top'
   - '+.inte.net'
   - '+.ioapk.com'
   - '+.iosgujian.com'
@@ -829,6 +831,7 @@ payload:
   - '+.lucky.gd'
   - '+.lujiangct.top'
   - '+.luxiangwu.com'
+  - '+.lvbhu.top'
   - '+.lw5.co'
   - '+.lx51ib3szv.cc'
   - '+.lybua.top'
@@ -1415,6 +1418,7 @@ payload:
   - '+.yifanera.com'
   - '+.yikeapi.com'
   - '+.yilihui.com'
+  - '+.yingmuwl.com'
   - '+.yingshi.dog'
   - '+.yinuofuli.com'
   - '+.yishares.com'
@@ -1476,6 +1480,7 @@ payload:
   - '+.zjjslawyer.com'
   - '+.zjshulong.com'
   - '+.zjxhedu.com'
+  - '+.zjxingyun.xin'
   - '+.zllinks.com'
   - '+.zmaticoo.com'
   - '+.zmis.me'

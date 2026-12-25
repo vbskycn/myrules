@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1796
+# TOTAL: 1801
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -487,6 +487,7 @@ payload:
   - DOMAIN-SUFFIX,dskj-ops.com
   - DOMAIN-SUFFIX,dtinsure.com
   - DOMAIN-SUFFIX,dtproj.top
+  - DOMAIN-SUFFIX,duoduoke.net
   - DOMAIN-SUFFIX,dushe1.app
   - DOMAIN-SUFFIX,duswx.com
   - DOMAIN-SUFFIX,dw2.co
@@ -785,6 +786,7 @@ payload:
   - DOMAIN-SUFFIX,infistar.cc
   - DOMAIN-SUFFIX,initaq.com
   - DOMAIN-SUFFIX,inmobicdn.net
+  - DOMAIN-SUFFIX,inout.top
   - DOMAIN-SUFFIX,inte.net
   - DOMAIN-SUFFIX,ioapk.com
   - DOMAIN-SUFFIX,iosgujian.com
@@ -926,6 +928,7 @@ payload:
   - DOMAIN-SUFFIX,lucky.gd
   - DOMAIN-SUFFIX,lujiangct.top
   - DOMAIN-SUFFIX,luxiangwu.com
+  - DOMAIN-SUFFIX,lvbhu.top
   - DOMAIN-SUFFIX,lw5.co
   - DOMAIN-SUFFIX,lx51ib3szv.cc
   - DOMAIN-SUFFIX,lybua.top
@@ -1512,6 +1515,7 @@ payload:
   - DOMAIN-SUFFIX,yifanera.com
   - DOMAIN-SUFFIX,yikeapi.com
   - DOMAIN-SUFFIX,yilihui.com
+  - DOMAIN-SUFFIX,yingmuwl.com
   - DOMAIN-SUFFIX,yingshi.dog
   - DOMAIN-SUFFIX,yinuofuli.com
   - DOMAIN-SUFFIX,yishares.com
@@ -1573,6 +1577,7 @@ payload:
   - DOMAIN-SUFFIX,zjjslawyer.com
   - DOMAIN-SUFFIX,zjshulong.com
   - DOMAIN-SUFFIX,zjxhedu.com
+  - DOMAIN-SUFFIX,zjxingyun.xin
   - DOMAIN-SUFFIX,zllinks.com
   - DOMAIN-SUFFIX,zmaticoo.com
   - DOMAIN-SUFFIX,zmis.me
