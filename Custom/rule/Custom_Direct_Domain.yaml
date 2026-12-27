@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1613
+# TOTAL: 1618
 
 payload:
   - '+.00333118.com'
@@ -68,6 +68,7 @@ payload:
   - '+.4kzn.cc'
   - '+.4xiaoshuo.org'
   - '+.4xvr.net'
+  - '+.51151.casacam.net'
   - '+.51kandianshi.com'
   - '+.51mowan.com'
   - '+.51tbox.com'
@@ -164,6 +165,7 @@ payload:
   - '+.aitongqian.com'
   - '+.aixiashu.la'
   - '+.aiyohoo.com'
+  - '+.aizuoye100.com'
   - '+.akamaihd.net'
   - '+.akamaized.net'
   - '+.aliziku.com'
@@ -798,6 +800,7 @@ payload:
   - '+.laogongju.com'
   - '+.latexlive.com'
   - '+.laupqc.com'
+  - '+.lckmzx.com'
   - '+.ldboost.com'
   - '+.ldd678.com'
   - '+.leadweigh.com'
@@ -1154,6 +1157,7 @@ payload:
   - '+.spisec.com'
   - '+.spst1.com'
   - '+.sptv.ii00.cc'
+  - '+.sqwannet.com'
   - '+.ssjj2.com'
   - '+.stargame.group'
   - '+.starlink.uno'
@@ -1223,6 +1227,7 @@ payload:
   - '+.tianlala.com'
   - '+.tianruo.xyz'
   - '+.timbrd.com'
+  - '+.timebook.cc'
   - '+.tixue.net'
   - '+.tjfuxinjia.com'
   - '+.tjnhscgs.com'

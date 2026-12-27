@@ -623,6 +623,16 @@ DOMAIN-SUFFIX,ahlt10010.com
 # 以下是准备向 GeoSite 上游仓库提交 PR 的国内冷门域名，收录后会注释对应内容
 # ---------------------------------------
 # 以下域名待提交 PR
+# add by Rule-Bot Client / Date: 2026-12-27 20:56:20
+DOMAIN-SUFFIX,sqwannet.com
+# add by Telegram user: JinjerTK / Date: 2026-12-27 19:44:59
+DOMAIN-SUFFIX,timebook.cc
+# add by Telegram user: Roarling / Date: 2026-12-27 15:30:01
+DOMAIN-SUFFIX,lckmzx.com
+# add by Telegram user: Roarling / Date: 2026-12-27 11:07:02
+DOMAIN-SUFFIX,aizuoye100.com
+# add by Rule-Bot Client / Date: 2026-12-27 10:57:57
+DOMAIN-SUFFIX,51151.casacam.net
 # add by Rule-Bot Client / Date: 2026-12-27 00:51:20
 DOMAIN-SUFFIX,likun.im
 # 益禾堂微信小程序 / add by Telegram user: tras5h / Date: 2026-12-27 00:23:03
