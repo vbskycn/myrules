@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1821
+# TOTAL: 1827
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -119,6 +119,7 @@ payload:
   - DOMAIN-SUFFIX,115cdn.de
   - DOMAIN-SUFFIX,123795.com
   - DOMAIN-SUFFIX,123clouddisk.com
+  - DOMAIN-SUFFIX,123jx.vip
   - DOMAIN-SUFFIX,1254225.com
   - DOMAIN-SUFFIX,12zayb.com
   - DOMAIN-SUFFIX,1335273.com
@@ -713,6 +714,7 @@ payload:
   - DOMAIN-SUFFIX,hkchat.app
   - DOMAIN-SUFFIX,hnchasing.com
   - DOMAIN-SUFFIX,hndk1.com
+  - DOMAIN-SUFFIX,hnxsl.top
   - DOMAIN-SUFFIX,hnxzctec.com
   - DOMAIN-SUFFIX,hnzjyw.com
   - DOMAIN-SUFFIX,ho9.cc
@@ -1141,6 +1143,7 @@ payload:
   - DOMAIN-SUFFIX,qianyuanshutou.com
   - DOMAIN-SUFFIX,qiaoqiaoyun.com
   - DOMAIN-SUFFIX,qiaoxuesi.com
+  - DOMAIN-SUFFIX,qibook.com
   - DOMAIN-SUFFIX,qingjiansoft.com
   - DOMAIN-SUFFIX,qinglue.com
   - DOMAIN-SUFFIX,qiongshu.net
@@ -1152,6 +1155,7 @@ payload:
   - DOMAIN-SUFFIX,qpe27.top
   - DOMAIN-SUFFIX,qqzeng.com
   - DOMAIN-SUFFIX,qswpt.com
+  - DOMAIN-SUFFIX,quanpt.com
   - DOMAIN-SUFFIX,quanxinfu.com
   - DOMAIN-SUFFIX,quanzhua.com
   - DOMAIN-SUFFIX,qushuiyin.ink
@@ -1229,6 +1233,7 @@ payload:
   - DOMAIN-SUFFIX,shuqiandiqiu.com
   - DOMAIN-SUFFIX,shytkjgs.com
   - DOMAIN-SUFFIX,shyxhy.com
+  - DOMAIN-SUFFIX,sinocld.com
   - DOMAIN-SUFFIX,sisiim.com
   - DOMAIN-SUFFIX,sixloy428.top
   - DOMAIN-SUFFIX,sjchess.com
@@ -1436,6 +1441,7 @@ payload:
   - DOMAIN-SUFFIX,wuhanjijin.com
   - DOMAIN-SUFFIX,wwwh.eu.org
   - DOMAIN-SUFFIX,wwwwqq.com
+  - DOMAIN-SUFFIX,wx-gascloud.com
   - DOMAIN-SUFFIX,wxdw.top
   - DOMAIN-SUFFIX,wyswgb.com
   - DOMAIN-SUFFIX,x-gpu.com
