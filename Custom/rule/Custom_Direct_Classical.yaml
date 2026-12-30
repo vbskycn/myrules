@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1827
+# TOTAL: 1830
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -258,6 +258,7 @@ payload:
   - DOMAIN-SUFFIX,aigodlike.com
   - DOMAIN-SUFFIX,aimes-soft.com
   - DOMAIN-SUFFIX,ainfinit.com
+  - DOMAIN-SUFFIX,ainomam.com
   - DOMAIN-SUFFIX,aisnogames.com
   - DOMAIN-SUFFIX,aistudio-app.com
   - DOMAIN-SUFFIX,aitongqian.com
@@ -947,6 +948,7 @@ payload:
   - DOMAIN-SUFFIX,lybua.top
   - DOMAIN-SUFFIX,lyihub.com
   - DOMAIN-SUFFIX,lyilife.com
+  - DOMAIN-SUFFIX,lynywlkj.com
   - DOMAIN-SUFFIX,lyxx.store
   - DOMAIN-SUFFIX,lzgame.top
   - DOMAIN-SUFFIX,m-team.cc
@@ -1177,6 +1179,7 @@ payload:
   - DOMAIN-SUFFIX,ro1029mango.com
   - DOMAIN-SUFFIX,rockchips.net
   - DOMAIN-SUFFIX,rocrp.net
+  - DOMAIN-SUFFIX,rongtai8.com
   - DOMAIN-SUFFIX,royqh.net
   - DOMAIN-SUFFIX,rsfcxq.com
   - DOMAIN-SUFFIX,rsmods.cc
