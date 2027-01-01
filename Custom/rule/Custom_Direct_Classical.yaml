@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1838
+# TOTAL: 1846
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -126,6 +126,7 @@ payload:
   - DOMAIN-SUFFIX,14590562.com
   - DOMAIN-SUFFIX,153532.com
   - DOMAIN-SUFFIX,16688.store
+  - DOMAIN-SUFFIX,16pa.top
   - DOMAIN-SUFFIX,17227877.com
   - DOMAIN-SUFFIX,17van.com
   - DOMAIN-SUFFIX,18927710.com
@@ -182,6 +183,7 @@ payload:
   - DOMAIN-SUFFIX,55555.ink
   - DOMAIN-SUFFIX,56tvc.com
   - DOMAIN-SUFFIX,580ai.net
+  - DOMAIN-SUFFIX,5laoban.com
   - DOMAIN-SUFFIX,60601826.com
   - DOMAIN-SUFFIX,618208.xyz
   - DOMAIN-SUFFIX,657192.com
@@ -359,6 +361,7 @@ payload:
   - DOMAIN-SUFFIX,bxlsj.com
   - DOMAIN-SUFFIX,byyang.top
   - DOMAIN-SUFFIX,byyoung.top
+  - DOMAIN-SUFFIX,c2r.top
   - DOMAIN-SUFFIX,c31lyi3.cc
   - DOMAIN-SUFFIX,ca-sinfusi.com
   - DOMAIN-SUFFIX,caetar.com
@@ -864,6 +867,7 @@ payload:
   - DOMAIN-SUFFIX,jzgj.com
   - DOMAIN-SUFFIX,jztysg.com
   - DOMAIN-SUFFIX,jzywy.com
+  - DOMAIN-SUFFIX,kabaojiedan.com
   - DOMAIN-SUFFIX,kaihong.com
   - DOMAIN-SUFFIX,kaijiacloud.com
   - DOMAIN-SUFFIX,kaijiejinrong.com
@@ -904,6 +908,7 @@ payload:
   - DOMAIN-SUFFIX,kwai.net
   - DOMAIN-SUFFIX,lanjiemao.com
   - DOMAIN-SUFFIX,lanyun.net
+  - DOMAIN-SUFFIX,lanzb.com
   - DOMAIN-SUFFIX,laogongju.com
   - DOMAIN-SUFFIX,latexlive.com
   - DOMAIN-SUFFIX,laupqc.com
@@ -911,6 +916,7 @@ payload:
   - DOMAIN-SUFFIX,ldboost.com
   - DOMAIN-SUFFIX,ldd678.com
   - DOMAIN-SUFFIX,leadweigh.com
+  - DOMAIN-SUFFIX,leaflow.net
   - DOMAIN-SUFFIX,leelen.com
   - DOMAIN-SUFFIX,letaoedu.com
   - DOMAIN-SUFFIX,letnovel3.com
@@ -1347,6 +1353,7 @@ payload:
   - DOMAIN-SUFFIX,tlkg.com
   - DOMAIN-SUFFIX,tluyou.com
   - DOMAIN-SUFFIX,tmallyc.com
+  - DOMAIN-SUFFIX,tmoretek.com
   - DOMAIN-SUFFIX,tmwanba.com
   - DOMAIN-SUFFIX,tnas.link
   - DOMAIN-SUFFIX,tnas.online
@@ -1573,6 +1580,7 @@ payload:
   - DOMAIN-SUFFIX,youkuimg.icu
   - DOMAIN-SUFFIX,youqian.pro
   - DOMAIN-SUFFIX,youzhiyouxing.com
+  - DOMAIN-SUFFIX,yoyoadx.com
   - DOMAIN-SUFFIX,yrqvlchq5.com
   - DOMAIN-SUFFIX,ysdps.com
   - DOMAIN-SUFFIX,yshoufa.com

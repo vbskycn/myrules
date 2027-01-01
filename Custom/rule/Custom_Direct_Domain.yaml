@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1635
+# TOTAL: 1643
 
 payload:
   - '+.00333118.com'
@@ -29,6 +29,7 @@ payload:
   - '+.14590562.com'
   - '+.153532.com'
   - '+.16688.store'
+  - '+.16pa.top'
   - '+.17227877.com'
   - '+.17van.com'
   - '+.18927710.com'
@@ -85,6 +86,7 @@ payload:
   - '+.55555.ink'
   - '+.56tvc.com'
   - '+.580ai.net'
+  - '+.5laoban.com'
   - '+.60601826.com'
   - '+.618208.xyz'
   - '+.657192.com'
@@ -262,6 +264,7 @@ payload:
   - '+.bxlsj.com'
   - '+.byyang.top'
   - '+.byyoung.top'
+  - '+.c2r.top'
   - '+.c31lyi3.cc'
   - '+.ca-sinfusi.com'
   - '+.caetar.com'
@@ -767,6 +770,7 @@ payload:
   - '+.jzgj.com'
   - '+.jztysg.com'
   - '+.jzywy.com'
+  - '+.kabaojiedan.com'
   - '+.kaihong.com'
   - '+.kaijiacloud.com'
   - '+.kaijiejinrong.com'
@@ -807,6 +811,7 @@ payload:
   - '+.kwai.net'
   - '+.lanjiemao.com'
   - '+.lanyun.net'
+  - '+.lanzb.com'
   - '+.laogongju.com'
   - '+.latexlive.com'
   - '+.laupqc.com'
@@ -814,6 +819,7 @@ payload:
   - '+.ldboost.com'
   - '+.ldd678.com'
   - '+.leadweigh.com'
+  - '+.leaflow.net'
   - '+.leelen.com'
   - '+.letaoedu.com'
   - '+.letnovel3.com'
@@ -1250,6 +1256,7 @@ payload:
   - '+.tlkg.com'
   - '+.tluyou.com'
   - '+.tmallyc.com'
+  - '+.tmoretek.com'
   - '+.tmwanba.com'
   - '+.tnas.link'
   - '+.tnas.online'
@@ -1476,6 +1483,7 @@ payload:
   - '+.youkuimg.icu'
   - '+.youqian.pro'
   - '+.youzhiyouxing.com'
+  - '+.yoyoadx.com'
   - '+.yrqvlchq5.com'
   - '+.ysdps.com'
   - '+.yshoufa.com'
